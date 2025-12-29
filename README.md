@@ -1,4 +1,4 @@
-# 🎨 Color Switcher App (React + Tailwind CSS)
+# 🎨 Bg Color Switcher App (React + Tailwind CSS)
 
 A simple and aesthetic **React color switcher application** that changes the background color of the screen using buttons.  
 This project is beginner-friendly and demonstrates **React state management**, **event handling**, and **Tailwind CSS styling**.
@@ -24,22 +24,14 @@ This project is beginner-friendly and demonstrates **React state management**, *
 
 ---
 
-## 📸 Preview
-
-> Click on any color button to instantly change the background color of the screen.
-
-_Add a screenshot here after running the project_
-
----
 
 ## 📂 Project Structure
 
 ```
 src/
 │── App.jsx
-│── App.css
 │── main.jsx
-│── index.css
+
 ```
 
 ---
